@@ -1,0 +1,36 @@
+# -----------------------------------------------------------------------
+# Files ignored by Git.
+# -----------------------------------------------------------------------
+
+#= Build
+build/
+dist/
+package/
+result
+result-*
+target/
+
+#= Develop
+.direnv/
+.claude/
+.agents/workspaces/
+.cargo/config.toml
+.idea/
+.zed/
+.vscode/
+*.swp
+*~
+
+#= Environment
+.env
+.env.*
+!.env.example
+
+#= OS
+.DS_Store
+Desktop.ini
+Thumbs.db
+
+#= Tests
+js/pkg/
+node_modules/

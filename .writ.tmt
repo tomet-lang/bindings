@@ -1,0 +1,37 @@
+::kind(writ)
+
+=[ Writ: workspace root ]
+
+Rules the bindings repository obeys.
+
+Only the author edits this file. An agent that finds a rule in its way
+proposes an edit here and stops. It does not work around the rule, and it
+does not relax the rule to fit the change it wanted to make.
+
+==[ crate-layering ]
+
+@rule(crate-layering){
+  guard: (twrit: layers)
+
+  layers: (
+    1: ("app", "java", "js", "python")
+    0: ("crates/core")
+  )
+}
+
+Every workspace member belongs to exactly one layer, and depends only on
+layers strictly below its own. Same-layer dependencies are allowed;
+upward ones are not.
+
+Layer 0 is what the bindings hand out and take (`tomet-binding`). Layer 1
+holds the bindings of each language, and `app`, which writes the schemas
+and declarations from the types of layer 0.
+
+==[ tmtroot-output-not-edited ]
+
+@rule(tmtroot-output-not-edited){
+  guard: (runs: "just docs-check")
+}
+
+A file exported from @dir(tmtroot/) is generated. Do not hand-edit it. Edit
+the source and re-export.

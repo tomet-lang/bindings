@@ -1,0 +1,37 @@
+::id(doc-readme)
+::export(
+  type: commonmark
+  path: "README.md"
+)
+::meta(
+  lang: en
+)
+
+$macro.generated_by(self::path)
+
+=[ Tomet Bindings ]
+
+Tomet for other languages and frameworks. The documents are read with `tomet`'s crates and converted with `tomet-convert`'s; this repository is what hands that to JavaScript, Python, Java and the web frameworks.
+
+==[ What is here ]
+
+-| @dir(crates/core) (`tomet-binding`) -- What the bindings hand out and take: a vault to read documents in, the processed document, and the diagnostics about it. Shared by the bindings of each language.
+-| @dir(js) (`@tomet/wasm`) -- JavaScript, through WebAssembly.
+-| @dir(python) (`tomet` on PyPI) -- Python.
+-| @dir(java) (`org.tomet:tomet`) -- Java.
+-| @dir(schema) -- The JSON Schemas of the AST wire format, of plain data and of what the bindings hand out (@file(schema/README.md)).
+-| @dir(astro), @dir(react), @dir(svelte) (`@tomet/astro`, `@tomet/react`, `@tomet/svelte`) -- The packages for those frameworks, on `@tomet/wasm`.
+-| @dir(app) -- Writes the schemas and the TypeScript declarations of `@tomet/wasm` (`js/ast.d.ts`, `js/binding.d.ts`) from the Rust types. `just docs` runs it, and `just docs-check` runs it with `--check`.
+
+The bindings' behaviour is specified under @dir(tmtroot/spec/bindings).
+
+==[ Building and Testing ]
+
+```bash
+`` just build
+`` just test
+`` just clippy
+`` just docs-check
+```
+
+The Nix packages are `tomet-wasm` (the `@tomet/wasm` package directory) and `tomet-astro`.

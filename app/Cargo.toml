@@ -1,0 +1,24 @@
+[package]
+name                   = "spec"
+version.workspace      = true
+edition.workspace      = true
+rust-version.workspace = true
+description            = "Writes the JSON Schemas and the TypeScript declarations the bindings publish."
+license.workspace      = true
+repository.workspace   = true
+publish                = false
+
+[dependencies]
+tomet-ast     = { workspace = true, features = ["schema"] }
+tomet-binding = { workspace = true, features = ["schema"] }
+#--- Crates.io ---
+anyhow     = { workspace = true }
+clap       = { workspace = true }
+schemars   = { workspace = true }
+serde_json = { workspace = true }
+
+[dev-dependencies]
+tomet-ast-parser = { workspace = true }
+# Holds the generated JSON Schemas of the AST to what serde writes. Without the default features:
+# nothing is fetched from a `$ref`, and no TLS or HTTP client is compiled.
+jsonschema = { version = "0.63", default-features = false }
