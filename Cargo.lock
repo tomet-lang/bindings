@@ -9,6 +9,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3019c0b8d883a8a17df3129e417ef463c087807d245e8881a31d583dee1c0519"
 dependencies = [
  "cfg-if",
+ "getrandom 0.3.4",
  "getrandom 0.4.3",
  "once_cell",
  "serde",
@@ -1220,7 +1221,7 @@ dependencies = [
 [[package]]
 name = "serde_cotomet"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "serde",
  "tomet-ast",
@@ -1439,7 +1440,7 @@ checksum = "8b36ee98fd31ec7426d599183e8fe26932a8dc1fb76ddb6214d05493377d34ca"
 [[package]]
 name = "tomet"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-ast",
  "tomet-ast-parser",
@@ -1459,7 +1460,7 @@ dependencies = [
 [[package]]
 name = "tomet-address"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "serde",
  "tomet-ast",
@@ -1470,7 +1471,7 @@ dependencies = [
 [[package]]
 name = "tomet-ast"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "schemars",
  "serde",
@@ -1483,7 +1484,7 @@ dependencies = [
 [[package]]
 name = "tomet-ast-parser"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-ast",
  "tomet-cst",
@@ -1514,7 +1515,7 @@ dependencies = [
 [[package]]
 name = "tomet-cache"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "serde_cotomet",
  "sha2",
@@ -1531,7 +1532,7 @@ dependencies = [
 [[package]]
 name = "tomet-config"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-ast",
  "tomet-ast-parser",
@@ -1588,7 +1589,7 @@ dependencies = [
 [[package]]
 name = "tomet-cst"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "rowan",
 ]
@@ -1596,7 +1597,7 @@ dependencies = [
 [[package]]
 name = "tomet-cst-parser"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-cst",
  "tomet-lexer",
@@ -1605,7 +1606,7 @@ dependencies = [
 [[package]]
 name = "tomet-declaration"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-ast",
  "tomet-scalar",
@@ -1618,7 +1619,7 @@ dependencies = [
 [[package]]
 name = "tomet-eval"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-ast",
  "tomet-ast-parser",
@@ -1636,7 +1637,7 @@ dependencies = [
 [[package]]
 name = "tomet-expr"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "time",
  "tomet-ast",
@@ -1653,7 +1654,7 @@ dependencies = [
 [[package]]
 name = "tomet-formatter"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-ast",
  "tomet-ast-parser",
@@ -1669,7 +1670,7 @@ dependencies = [
 [[package]]
 name = "tomet-highlight"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-cst",
  "tomet-cst-parser",
@@ -1678,7 +1679,7 @@ dependencies = [
 [[package]]
 name = "tomet-id"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "nanoid",
  "tomet-type",
@@ -1688,7 +1689,7 @@ dependencies = [
 [[package]]
 name = "tomet-indexer"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "ignore",
  "tomet-ast",
@@ -1732,7 +1733,7 @@ dependencies = [
 [[package]]
 name = "tomet-lexer"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-cst",
  "tomet-span",
@@ -1741,7 +1742,7 @@ dependencies = [
 [[package]]
 name = "tomet-links"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-address",
  "tomet-ast",
@@ -1756,7 +1757,7 @@ dependencies = [
 [[package]]
 name = "tomet-load"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "directories",
  "tomet-ast",
@@ -1782,7 +1783,7 @@ dependencies = [
 [[package]]
 name = "tomet-load-config"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-ast-parser",
  "tomet-config",
@@ -1791,7 +1792,7 @@ dependencies = [
 [[package]]
 name = "tomet-lowering"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-ast",
  "tomet-cst",
@@ -1805,12 +1806,12 @@ dependencies = [
 [[package]]
 name = "tomet-position"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 
 [[package]]
 name = "tomet-printer"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-ast",
  "tomet-config",
@@ -1836,7 +1837,7 @@ dependencies = [
 [[package]]
 name = "tomet-query"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-ast",
  "tomet-scalar",
@@ -1848,7 +1849,7 @@ dependencies = [
 [[package]]
 name = "tomet-scalar"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "schemars",
  "serde",
@@ -1857,7 +1858,7 @@ dependencies = [
 [[package]]
 name = "tomet-semantics"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "serde_json",
  "tomet-address",
@@ -1873,7 +1874,7 @@ dependencies = [
 [[package]]
 name = "tomet-semantics-core"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-ast",
  "tomet-scalar",
@@ -1883,12 +1884,12 @@ dependencies = [
 [[package]]
 name = "tomet-sort"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 
 [[package]]
 name = "tomet-span"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "schemars",
  "serde",
@@ -1897,7 +1898,7 @@ dependencies = [
 [[package]]
 name = "tomet-spec-derive"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1907,7 +1908,7 @@ dependencies = [
 [[package]]
 name = "tomet-spelling"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-scalar",
  "tomet-type",
@@ -1916,7 +1917,7 @@ dependencies = [
 [[package]]
 name = "tomet-style"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-ast",
  "unicode-width",
@@ -1925,7 +1926,7 @@ dependencies = [
 [[package]]
 name = "tomet-tome"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-ast",
  "tomet-sort",
@@ -1935,7 +1936,7 @@ dependencies = [
 [[package]]
 name = "tomet-transform"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "time",
  "tomet-ast",
@@ -1953,7 +1954,7 @@ dependencies = [
 [[package]]
 name = "tomet-tree"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-ast",
  "tomet-scalar",
@@ -1963,7 +1964,7 @@ dependencies = [
 [[package]]
 name = "tomet-type"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-scalar",
 ]
@@ -1971,7 +1972,7 @@ dependencies = [
 [[package]]
 name = "tomet-validator"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-ast",
  "tomet-semantics",
@@ -1984,7 +1985,7 @@ dependencies = [
 [[package]]
 name = "tomet-validator-blueprint"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-ast",
  "tomet-expr",
@@ -2003,7 +2004,7 @@ dependencies = [
 [[package]]
 name = "tomet-validator-core"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "serde",
  "tomet-address",
@@ -2024,7 +2025,7 @@ dependencies = [
 [[package]]
 name = "tomet-validator-profile"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-ast",
  "tomet-declaration",
@@ -2038,7 +2039,7 @@ dependencies = [
 [[package]]
 name = "tomet-validator-rule"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-ast",
  "tomet-scalar",
@@ -2051,7 +2052,7 @@ dependencies = [
 [[package]]
 name = "tomet-vault"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "tomet-ast",
  "tomet-ast-parser",
@@ -2069,7 +2070,7 @@ dependencies = [
 [[package]]
 name = "tomet-workspace"
 version = "0.5.0"
-source = "git+https://github.com/tomet-lang/tomet.git#27f19852c01b1540818f969da84a56b8ec7b9d5b"
+source = "git+https://github.com/tomet-lang/tomet.git#d7376740074638286c4700d072145c2f4ed64553"
 dependencies = [
  "anyhow",
  "tomet-ast",

@@ -1,4 +1,4 @@
-<!-- Generated from tmtroot/bindings/schema/readme.tmt. Edit that, then `tomet export .`. -->
+<!-- Generated from tmtroot/bindings/schema/readme.tmt. Edit that, then `tomet-convert .`. -->
 
 # Tomet JSON Schemas
 

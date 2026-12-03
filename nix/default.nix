@@ -47,6 +47,7 @@ flake-parts.lib.mkFlake { inherit inputs; } {
         inherit inputs;
         fenix = inputs.fenix.packages.${system};
         inherit (tometPkgs) tomet;
+        inherit (inputs.tomet-convert.packages.${system}) tomet-convert;
         inherit (twritPkgs) twrit;
         inherit (catastoPkgs) catasto;
         inherit (sishoPkgs) sisho;

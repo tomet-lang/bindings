@@ -24,6 +24,13 @@
     };
 
     #= Tools
+    tomet-convert = {
+      url = "github:tomet-lang/tomet-convert";
+      inputs.tomet.follows = "";
+      inputs.twrit.follows = "";
+      inputs.catasto.follows = "";
+      inputs.sisho.follows = "";
+    };
     tomet = {
       url = "github:tomet-lang/tomet";
       inputs.twrit.follows = "";

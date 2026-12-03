@@ -16,7 +16,7 @@ clippy:
 docs:
     cargo run -q -p spec -- schema --out schema
     cargo run -q -p spec -- typescript --out js
-    tomet export .
+    tomet-convert .
     tomet format -i .
 
 # Check that all documents parse, format cleanly, match export targets, and that the schemas and
@@ -24,7 +24,7 @@ docs:
 docs-check:
     tomet check .
     tomet format --check .
-    tomet export --check .
+    tomet-convert --check .
     twrit check .
     catasto check .
     cargo run -q -p spec -- schema --check --out schema
